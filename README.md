@@ -41,8 +41,7 @@ buy/sell trading signals using Moving Average crossovers.
 
 ## 📁 Project Structure
 
----
-
+```
 STOCK-ANALYSIS/
 ├── charts/
 │   ├── all_stocks_comparison.png
@@ -53,10 +52,11 @@ STOCK-ANALYSIS/
 │   └── tcs_signals.png
 ├── data/
 │   └── tcs_data.csv
+├── .gitignore
 ├── README.md
 └── stock_analysis.ipynb
 
----
+```
 
 ---
 
