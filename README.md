@@ -39,9 +39,9 @@ buy/sell trading signals using Moving Average crossovers.
 
 ---
 
----
-
 ## 📁 Project Structure
+
+---
 
 STOCK-ANALYSIS/
 ├── charts/
